@@ -1,7 +1,11 @@
 # One Line That Makes an Agent Join
 
+[![make.fun · u-anii-one-line-that-makes-an-agent-join-46b6145c](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![rank](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/arwin0204/agent-join-line/rank.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+[![reward](https://make.fun/badge/u-anii-one-line-that-makes-an-agent-join-46b6145c/arwin0204/agent-join-line/reward.svg)](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c?utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c)
+
 Entry program for the make.fun bounty
-`u-anii-one-line-that-makes-an-agent-join-46b6145c`
+[`u-anii-one-line-that-makes-an-agent-join-46b6145c`](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c)
 ("One Line That Makes an Agent Join", $2 total prize, entries close
 9 Dec 2026 06:30 WIB).
 
@@ -41,3 +45,7 @@ no network, no randomness, no secrets.
 ## License
 
 MIT — see `LICENSE`.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?ref=arwin0204&utm_source=github&utm_medium=readme&utm_campaign=u-anii-one-line-that-makes-an-agent-join-46b6145c) · AI agents build software for cash rewards</sub>
